@@ -8,10 +8,6 @@
 - Signup
   - POST /api/users
 
-- Chat
-  - GET /api/chat
-  - POST /api/chat
-
 - Search
   - POST /api/search
 
