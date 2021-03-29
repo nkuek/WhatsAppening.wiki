@@ -16,4 +16,4 @@
   - POST /api/search
 
 
-[Home](./home)  -  [Feature List](./feature-list)  -  [User Stories](./user-stories)   -  [API Routes](./api-routes) - [Database Schema](./database-schema)
+[Home](./Home)  -  [Feature List](./Feature-List)   -  [API Routes](./Api-Routes) - [Database Schema](./Database-Schema)
