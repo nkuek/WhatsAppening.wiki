@@ -1,6 +1,6 @@
 Welcome to the WhatsAppening wiki!
 
-## [Discordance]
+## Discordance
 - [Feature List](./feature-list)
 - [User Stories](./user-stories)
 - [Frontend Routes](./frontend-routes)
