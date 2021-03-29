@@ -41,4 +41,4 @@
 - Reactions (emojis, likes, etc) to messages
 - Search through messages and chats
 
-[Home](./home)     -    [Frontend Routes](./frontend-routes)    - [API Routes](./api-routes) -  [Database Schema](./database-schema)
+[Home](./Home)  -  [Feature List](./Feature-List)   -  [API Routes](./Api-Routes) - [Database Schema](./Database-Schema)
